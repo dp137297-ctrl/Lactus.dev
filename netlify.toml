@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Cloudflare Pages uses the same settings:
+#   Build command: npm run build
+#   Output directory: dist
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
